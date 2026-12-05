@@ -1,0 +1,39 @@
+From a66ad67b18add807fba349fe9bf5b2c5eb00b1d0 Mon Sep 17 00:00:00 2001
+From: Assistant <noreply@example.com>
+Date: Sat, 5 Dec 2026 23:25:38 +0000
+Subject: [PATCH 2/3] Add phone number to schema and llms.txt
+
+---
+ index.html | 2 +-
+ llms.txt   | 2 +-
+ 2 files changed, 2 insertions(+), 2 deletions(-)
+
+diff --git a/index.html b/index.html
+index 09c7189..63e5998 100644
+--- a/index.html
++++ b/index.html
+@@ -11,7 +11,7 @@
+   "alternateName": "Ses Garites Pals",
+   "description": "A 16th-century fortified Catalan Masia in Pals, Costa Brava. Exclusively hired as a whole estate — 6 bedrooms, 6 bathrooms, private pool, medieval vaulted halls, and private grounds. Ideal for weddings, retreats, and luxury family gatherings.",
+   "url": "https://sesgarites.com",
+-  "telephone": "",
++  "telephone": "+34617345933",
+   "email": "montsetarrus71+sesgarites@gmail.com",
+   "image": [
+     "https://sesgarites.com/images/img_0.jpeg",
+diff --git a/llms.txt b/llms.txt
+index 8050e75..b20cc69 100644
+--- a/llms.txt
++++ b/llms.txt
+@@ -8,7 +8,7 @@
+ - Features: private pool and gardens, stone-vaulted dining hall, library lounge, garden terrace, WiFi, parking, air conditioning and heating. Private chef available on request.
+ - Rental: whole estate only, never by the room. Minimum stay 3 nights in low and mid season, 7 nights in high season.
+ - Prices and availability: see https://sesgarites.com/#pricing and the calendar at https://sesgarites.com/booking-calendar.html
+-- How to book: use the enquiry form at https://sesgarites.com/Contact.html or email montsetarrus71+sesgarites@gmail.com
++- How to book: use the enquiry form at https://sesgarites.com/Contact.html or email montsetarrus71+sesgarites@gmail.com, or call/WhatsApp +34 617 345 933
+ 
+ ## Pages
+ - [Home (English)](https://sesgarites.com/): the estate, prices and enquiry
+-- 
+2.34.1
+

@@ -1,0 +1,45 @@
+From fe5d9e6161b5c6a20acfac9f136340d83ea0eb7e Mon Sep 17 00:00:00 2001
+From: Assistant <noreply@example.com>
+Date: Sat, 5 Dec 2026 23:26:00 +0000
+Subject: [PATCH 3/3] Show phone/WhatsApp in the visible contact area (EN + ES
+ home)
+
+---
+ index-es.html | 4 ++++
+ index.html    | 5 +++++
+ 2 files changed, 9 insertions(+)
+
+diff --git a/index-es.html b/index-es.html
+index a292a15..97f179c 100644
+--- a/index-es.html
++++ b/index-es.html
+@@ -1007,6 +1007,10 @@ nav.scrolled .nav-hamburger span { background: var(--ink); }
+         <span class="enquiry-contact-label">Email</span>
+         <span class="enquiry-contact-value"><a href="mailto:montsetarrus71+sesgarites@gmail.com?subject=Consulta%20-%20Ses%20Garites&body=Hola%2C%0A%0AEstoy%20interesado%2Fa%20en%20reservar%20Ses%20Garites.%0A%0ANombre%3A%0AFechas%3A%0AN%C3%BAmero%20de%20huéspedes%3A%0ATipo%20de%20ocasión%3A%0A%0AGracias">Contáctanos</a></span>
+       </div>
++      <div class="enquiry-contact">
++        <span class="enquiry-contact-label">Teléfono / WhatsApp</span>
++        <span class="enquiry-contact-value"><a href="https://wa.me/34617345933" target="_blank" rel="noopener">+34 617 345 933</a></span>
++      </div>
+       <div class="enquiry-contact" style="margin-top:1.5rem;">
+         <span class="enquiry-contact-label">Ubicación</span>
+         <span class="enquiry-contact-value">Pals · Baix Empordà · Costa Brava</span>
+diff --git a/index.html b/index.html
+index 63e5998..a2ded08 100644
+--- a/index.html
++++ b/index.html
+@@ -1361,6 +1361,11 @@ nav.scrolled .nav-hamburger span { background: var(--ink); }
+         </div>
+      
+         
++        <div class="enquiry-contact">
++          <span class="enquiry-contact-label">Phone / WhatsApp</span>
++          <span class="enquiry-contact-value"><a href="https://wa.me/34617345933" target="_blank" rel="noopener">+34 617 345 933</a></span>
++        </div>
++
+         <div class="enquiry-contact" style="margin-top:1.5rem;">
+           <span class="enquiry-contact-label">Location</span>
+           <span class="enquiry-contact-value">Pals · Baix Empordà · Costa Brava</span>
+-- 
+2.34.1
+
