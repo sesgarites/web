@@ -77,7 +77,7 @@
     var yes = document.createElement('button');
     yes.type = 'button';
     yes.textContent = t.accept;
-    yes.style.cssText = btnBase + 'background:#d9c58f;color:#1c1a17;';
+    yes.style.cssText = btnBase;
     yes.onclick = function () {
       try { localStorage.setItem(KEY, 'accepted'); } catch (e) {}
       loadAnalytics();
