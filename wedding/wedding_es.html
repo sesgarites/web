@@ -410,6 +410,13 @@
 </div>
 <div class="arch-divider"></div>
 
+<div style="text-align:center; margin-top:1.5rem;">
+  <a href="#" class="more-images-link"
+     onclick="openGallery('images/wedding'); return false;">
+    Fotos
+  </a>
+</div>
+  
 <section class="estate reveal">
   <div class="wrap">
     <div class="grid">
@@ -639,6 +646,16 @@
 </div>
 
 <footer>sesgarites.com · Pals, Baix Empordà, Costa Brava, Cataluña</footer>
+<script>
+  function openGallery(folderPath) {
+    const url = 'gallery.html?folder=' + encodeURIComponent(folderPath);
+    window.open(
+      url,
+      'imageGallery',
+      'width=1100,height=750,resizable=yes,scrollbars=yes'
+    );
+  }
+</script>
 
 <script>
   const els = document.querySelectorAll('.reveal');
