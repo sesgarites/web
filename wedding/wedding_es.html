@@ -146,6 +146,43 @@
   }
   .hero .loc::before,.hero .loc::after{content:""; width:36px; height:1px; background:var(--gold-soft); opacity:0.6;}
 
+   /* ----------- MORE IMAGES ------------ */
+  .more-images-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin: 0.25rem auto 0;
+  padding: 14px 30px;
+  border: 1px solid var(--rose);
+  border-radius: 2px 2px 24px 2px;
+  color: var(--rose-deep);
+  background: transparent;
+  font-family: 'Libre Franklin', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.more-images-link::after {
+  content: "↗";
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.more-images-link:hover {
+  background: var(--rose);
+  border-color: var(--rose);
+  color: var(--stone-dark);
+}
+
+.more-images-link:focus-visible {
+  outline: 2px solid var(--rose);
+  outline-offset: 4px;
+}
+    
   /* ---------- SECTION SHELL ---------- */
   section{padding:96px 0;}
   .section-head{max-width:640px; margin-bottom:56px;}
